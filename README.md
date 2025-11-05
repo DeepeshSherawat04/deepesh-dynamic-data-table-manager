@@ -1,36 +1,116 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Dynamic Data Table Manager
 
-## Getting Started
+A clean, modern web app for managing and visualizing data — built with Next.js 14, Redux Toolkit, and Material-UI.
+It lets you import, edit, and organize data directly in the browser with smart tools like CSV import/export, inline editing, and column customization.
 
-First, run the development server:
+✨ What It Does
 
-```bash
+Interactive Table: View and manage data in a sortable, paginated table.
+Search Instantly: Find anything with real-time global search.
+CSV Import & Export: Upload CSV files with validation, and export your filtered or customized view anytime.
+Custom Columns: Show, hide, or add your own columns — your preferences stay saved.
+Inline Editing: Edit rows directly inside the table, with validation for each field.
+Light/Dark Mode: Switch themes easily for better readability.
+Responsive Design: Works smoothly on desktop, tablet, and mobile screens.
+
+🧠 Tech Behind the App
+
+Framework: Next.js 14 (App Router)
+Language: TypeScript
+State Management: Redux Toolkit + Redux Persist
+UI Library: Material-UI (MUI)
+CSV Tools: PapaParse & FileSaver.js
+Validation: React Hook Form ready
+Storage: LocalStorage for saving user preferences
+
+🚀 How to Run It
+
+Clone this repo
+
+git clone <your-repo-url>
+cd dynamic-data-table
+
+Install dependencies -
+npm install
+
+Start the app -
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Open your browser and visit http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+📁 Project Overview
+dynamic-data-table/
+├── app/                # Next.js app entry and layout
+├── components/         # UI components (table, toolbar, modals, etc.)
+├── redux/              # State management (table & column slices)
+├── utils/              # Helper functions (CSV, localStorage)
+└── types/              # TypeScript interfaces
 
-## Learn More
+💡 How It Works
+Importing Data
 
-To learn more about Next.js, take a look at the following resources:
+Click “Import CSV”
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Upload or use the sample CSV
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Invalid entries show detailed error messages
 
-## Deploy on Vercel
+Once uploaded, the data appears instantly
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Editing Records
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Click the edit icon on a row
+
+Update values directly in the table
+
+Save or cancel — validation ensures only correct data is accepted
+
+Managing Columns
+
+Open “Manage Columns”
+
+Show/hide columns or add new custom ones
+
+Your layout is saved for next time
+
+🎯 What Makes It Special
+
+Smart sorting with clear visual feedback
+
+Real-time search across all fields
+
+Fully persistent state (your setup remains after refresh)
+
+Clean MUI design and smooth transitions
+
+Works perfectly on any screen size
+
+🧪 Test It Yourself
+
+Try uploading:
+
+Missing-field CSVs (to see validation)
+
+Mixed-type data (to check sorting)
+
+Refresh after customization (to test persistence)
+
+Different screen sizes (for responsiveness)
+
+🧩 Why I Built It
+
+This project shows my ability to:
+
+Build complex, real-world UI features
+
+Use Redux Toolkit for structured, scalable state management
+
+Apply TypeScript for type-safe and maintainable code
+
+Design responsive, user-friendly interfaces with MUI
+
+Handle data import/export and inline editing elegantly
+
+Built with ❤️ using Next.js, Redux Toolkit, and Material-UI.
+A project focused on usability, performance, and real-world functionality.
